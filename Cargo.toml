@@ -1,0 +1,10 @@
+[package]
+name = "svg2ico"
+version = "0.1.0"
+edition = "2021"  # 2024 尚未发布稳定版，请使用 2021
+
+[dependencies]
+# SVG 渲染核心库
+resvg = "0.28"
+# ICO 生成库
+ico = "0.3"
