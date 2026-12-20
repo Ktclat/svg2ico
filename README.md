@@ -1,6 +1,6 @@
 # 🎨 svg2ico
 
-![GitHub](https://img.shields.io/github/license/Ktclat/svg2ico)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red)](LICENSE)
 ![GitHub top language](https://img.shields.io/github/languages/top/Ktclat/svg2ico)
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/Ktclat/svg2ico)
 
@@ -58,6 +58,8 @@ svg2ico.exe path/to/icon.svg
 4. 在`target/release`目录下获取可执行文件。
 
 ## 📄 许可证
-* 本项目采用 MIT 许可证。
+* 本项目自有内容采用 [MITNC-1.0](LICENSE)。
 
 <p align="center"> 如果是这个工具帮到了你，欢迎点一个 ⭐️ Star！ </p>
+
+本仓库中 Ktclat 有权重新授权的原创内容，自本次变更起采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE，排除 Anthropic 及其相关方，不是 OSI 开源许可证）。第三方内容仍适用各自原许可；已按 MIT 发布的历史版本不受影响。
